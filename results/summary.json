@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "The Deflection Dividend",
+    "note": "Model, not measurement. Inputs are public 2026 benchmarks.",
+    "agent_unit_cost": 37500000,
+    "inputs": {
+      "SALARY": {
+        "part_time": 24000000,
+        "regular": 30000000,
+        "moel_fair": 41990000
+      },
+      "MULT": {
+        "conservative": 1.2,
+        "base": 1.25
+      },
+      "DEFLECT": {
+        "conservative": 0.4,
+        "base": 0.55,
+        "optimistic": 0.7
+      },
+      "owner_hours_day": 2.0,
+      "min_wage_hourly": 10320
+    }
+  },
+  "loaded_cost": {
+    "part_time": {
+      "gross": 24000000,
+      "loaded_low": 28800000,
+      "loaded_high": 30000000
+    },
+    "regular": {
+      "gross": 30000000,
+      "loaded_low": 36000000,
+      "loaded_high": 37500000
+    },
+    "moel_fair": {
+      "gross": 41990000,
+      "loaded_low": 50388000,
+      "loaded_high": 52487500
+    }
+  },
+  "savings_by_profile": {
+    "owner_1": {
+      "agents": 1,
+      "fte_reduced": {
+        "conservative": 0.4,
+        "base": 0.55,
+        "optimistic": 0.7
+      },
+      "annual_saving": {
+        "conservative": 15000000,
+        "base": 20625000,
+        "optimistic": 26250000
+      }
+    },
+    "team_3": {
+      "agents": 3,
+      "fte_reduced": {
+        "conservative": 1.2,
+        "base": 1.65,
+        "optimistic": 2.1
+      },
+      "annual_saving": {
+        "conservative": 45000000,
+        "base": 61875000,
+        "optimistic": 78750000
+      }
+    },
+    "team_5": {
+      "agents": 5,
+      "fte_reduced": {
+        "conservative": 2.0,
+        "base": 2.75,
+        "optimistic": 3.5
+      },
+      "annual_saving": {
+        "conservative": 75000000,
+        "base": 103125000,
+        "optimistic": 131250000
+      }
+    },
+    "team_10": {
+      "agents": 10,
+      "fte_reduced": {
+        "conservative": 4.0,
+        "base": 5.5,
+        "optimistic": 7.0
+      },
+      "annual_saving": {
+        "conservative": 150000000,
+        "base": 206250000,
+        "optimistic": 262500000
+      }
+    }
+  },
+  "owner_case": {
+    "hours_recovered_month": 28.6,
+    "value_month": 295152,
+    "value_year": 3541824
+  },
+  "breakeven": {
+    "anchor_saving_team3": 61875000,
+    "rows": [
+      {
+        "price_month": 100000,
+        "price_year": 1200000,
+        "net_saving": 60675000,
+        "roi_multiple": 51.6
+      },
+      {
+        "price_month": 200000,
+        "price_year": 2400000,
+        "net_saving": 59475000,
+        "roi_multiple": 25.8
+      },
+      {
+        "price_month": 300000,
+        "price_year": 3600000,
+        "net_saving": 58275000,
+        "roi_multiple": 17.2
+      }
+    ]
+  },
+  "sensitivity": {
+    "deflections": [
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75
+    ],
+    "teams": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      10
+    ],
+    "grid": [
+      [
+        11250000,
+        22500000,
+        33750000,
+        56250000,
+        78750000,
+        112500000
+      ],
+      [
+        13125000,
+        26250000,
+        39375000,
+        65625000,
+        91875000,
+        131250000
+      ],
+      [
+        15000000,
+        30000000,
+        45000000,
+        75000000,
+        105000000,
+        150000000
+      ],
+      [
+        16875000,
+        33750000,
+        50625000,
+        84375000,
+        118125000,
+        168750000
+      ],
+      [
+        18750000,
+        37500000,
+        56250000,
+        93750000,
+        131250000,
+        187500000
+      ],
+      [
+        20625000,
+        41250000,
+        61875000,
+        103125000,
+        144375000,
+        206250000
+      ],
+      [
+        22500000,
+        45000000,
+        67500000,
+        112500000,
+        157500000,
+        225000000
+      ],
+      [
+        24375000,
+        48750000,
+        73125000,
+        121875000,
+        170625000,
+        243750000
+      ],
+      [
+        26250000,
+        52500000,
+        78750000,
+        131250000,
+        183750000,
+        262500000
+      ],
+      [
+        28125000,
+        56250000,
+        84375000,
+        140625000,
+        196875000,
+        281250000
+      ]
+    ],
+    "agent_cost": 37500000
+  }
+}
